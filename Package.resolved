@@ -1,52 +1,51 @@
 {
-  "object": {
-    "pins": [
-      {
-        "package": "CryptoSwift",
-        "repositoryURL": "https://github.com/krzyzanowskim/CryptoSwift.git",
-        "state": {
-          "branch": null,
-          "revision": "7892a123f7e8d0fe62f9f03728b17bbd4f94df5c",
-          "version": "1.8.1"
-        }
-      },
-      {
-        "package": "swift-bases",
-        "repositoryURL": "https://github.com/swift-libp2p/swift-bases.git",
-        "state": {
-          "branch": null,
-          "revision": "3cf27cf95d70248b0a1d99eee06cdf8b235241a8",
-          "version": "0.0.3"
-        }
-      },
-      {
-        "package": "swift-multibase",
-        "repositoryURL": "https://github.com/swift-libp2p/swift-multibase.git",
-        "state": {
-          "branch": null,
-          "revision": "45f3cf2844477b9d211e1d3e793d0853134fd942",
-          "version": "0.0.2"
-        }
-      },
-      {
-        "package": "swift-multicodec",
-        "repositoryURL": "https://github.com/swift-libp2p/swift-multicodec.git",
-        "state": {
-          "branch": null,
-          "revision": "3ea551d87a15e390d48c379fda350e7495000929",
-          "version": "0.0.7"
-        }
-      },
-      {
-        "package": "swift-varint",
-        "repositoryURL": "https://github.com/swift-libp2p/swift-varint.git",
-        "state": {
-          "branch": null,
-          "revision": "3d1e3c9ca4824d5acaf40ff46e96c0b956599271",
-          "version": "0.0.1"
-        }
+  "originHash" : "dcb3d0a531383b14271fadac9fc6d513c74f9aecc8ef2e62acb6d4d77f5598d5",
+  "pins" : [
+    {
+      "identity" : "cryptoswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/krzyzanowskim/CryptoSwift.git",
+      "state" : {
+        "revision" : "7892a123f7e8d0fe62f9f03728b17bbd4f94df5c",
+        "version" : "1.8.1"
       }
-    ]
-  },
-  "version": 1
+    },
+    {
+      "identity" : "swift-bases",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sbeitzel/swift-bases.git",
+      "state" : {
+        "branch" : "feature/update_for_swift_6_2",
+        "revision" : "1fcf2098cc15d7bc4750a43993553374fefb06e5"
+      }
+    },
+    {
+      "identity" : "swift-multibase",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sbeitzel/swift-multibase.git",
+      "state" : {
+        "branch" : "feature/update_for_swift_6_2",
+        "revision" : "cfed729acb3b6189a8198cd8222145cce6b6d251"
+      }
+    },
+    {
+      "identity" : "swift-multicodec",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sbeitzel/swift-multicodec.git",
+      "state" : {
+        "branch" : "feature/update_for_swift_6_2",
+        "revision" : "9f9fb35877e8d23f594ce983e43c7383f2f3f644"
+      }
+    },
+    {
+      "identity" : "swift-varint",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sbeitzel/swift-varint.git",
+      "state" : {
+        "branch" : "feature/update_for_swift_6_2",
+        "revision" : "b68fb4214c720fba397237ba22613810f0034cf8"
+      }
+    }
+  ],
+  "version" : 3
 }

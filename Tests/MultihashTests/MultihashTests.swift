@@ -280,7 +280,7 @@ final class MultihashTests: XCTestCase {
         }
     }
 
-    static var allTests = [
+    static let allTests = [
         ("testHashFunctions", testHashFunctions),
         ("testHashFunctionsManually", testHashFunctionsManually),
         ("testSHA1", testSHA1),
